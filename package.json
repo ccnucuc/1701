@@ -1,0 +1,22 @@
+{
+  "name": "1701winzrx",
+  "version": "1.2.0",
+  "description": "1701winzrx Discord bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.2",
+    "@snazzah/davey": "^0.1.10",
+    "chalk": "^4.1.2",
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.4.5",
+    "libsodium-wrappers": "^0.7.16",
+    "opusscript": "^0.1.1",
+    "play-dl": "^1.9.7"
+  }
+}
